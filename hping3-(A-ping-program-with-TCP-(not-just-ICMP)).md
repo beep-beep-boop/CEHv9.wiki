@@ -208,16 +208,15 @@ hping3 [ -hvnqVDzZ012WrfxykQbFSRPAUXYjJBuTG ] [ -c count ] [ -i wait ] [ --fast 
 * Common Options
 
 * -d --data data size
-
-* Set packet body size. Warning, using --data 40 hping3 will not generate 0 byte packets but protocol_header+40 bytes. hping3 will display packet size information as first line output, like this: HPING www.yahoo.com (ppp0 204.71.200.67): NO FLAGS are set, 40 headers + 40 data bytes
+ Set packet body size. Warning, using --data 40 hping3 will not generate 0 byte packets but protocol_header+40 bytes. hping3 will display packet size information as first line output, like this: HPING www.yahoo.com (ppp0 204.71.200.67): NO FLAGS are set, 40 headers + 40 data bytes
 * -E --file filename
-* Use filename contents to fill packet's data.
+Use filename contents to fill packet's data.
 * -e --sign signature
-* Fill first signature length bytes of data with signature. If the signature length is bigger than data size an error message will be displayed. If you don't specify the data size hping will use the signature size as data size. This option can be used safely with --file filename option, remainder data space will be filled using filename.
+ Fill first signature length bytes of data with signature. If the signature length is bigger than data size an error message will be displayed. If you don't specify the data size hping will use the signature size as data size. This option can be used safely with --file filename option, remainder data space will be filled using filename.
 * -j --dump
-* Dump received packets in hex.
+ Dump received packets in hex.
 * -J --print
-* Dump received packets' printable characters.
+ Dump received packets' printable characters.
 * -B --safe
 * Enable safe protocol, using this option lost packets in file transfers will be resent. For example in order to send file /etc/passwd from host A to host B you may use the following:
 * [host_a]
@@ -236,9 +235,10 @@ hping3 [ -hvnqVDzZ012WrfxykQbFSRPAUXYjJBuTG ] [ -c count ] [ -i wait ] [ --fast 
 * Don't show RTT information in traceroute mode. The ICMP time exceeded RTT information aren't even calculated if this option is set.
 * --tcpexitcode
 * Exit with last received packet tcp->th_flag as exit code. Useful for scripts that need, for example, to known if the port 999 of some host reply with SYN/ACK or with RST in response to SYN, i.e. the service is up or down.
-* Tcp Output Format
 
-* The standard TCP output format is the following:
+Tcp Output Format
+
+The standard TCP output format is the following:
 
 * len=46 ip=192.168.1.1 flags=RA DF seq=0 ttl=255 id=0 win=0 rtt=0.4 ms
 
@@ -272,23 +272,23 @@ hping3 [ -hvnqVDzZ012WrfxykQbFSRPAUXYjJBuTG ] [ -c count ] [ -i wait ] [ --fast 
 
 * urp is the TCP urgent pointer value.
 
-* Udp Output Format
+Udp Output Format
 
-* The standard output format is:
+The standard output format is:
 
 * len=46 ip=192.168.1.1 seq=0 ttl=64 id=0 rtt=6.0 ms
 
 * The field meaning is just the same as the TCP output meaning of the same fields.
 
-* Icmp Output Format
+Icmp Output Format
 
 * An example of ICMP output is:
 
 * ICMP Port Unreachable from ip=192.168.1.1 name=nano.marmoc.net
 
-* It is very simple to understand. It starts with the string "ICMP" followed by the description of the ICMP error, Port Unreachable in the example. The ip field is the IP source address of the IP datagram containing the ICMP error, the name field is just the numerical address resolved to a name (a dns PTR request) or UNKNOWN if the resolution failed.
+It is very simple to understand. It starts with the string "ICMP" followed by the description of the ICMP error, Port Unreachable in the example. The ip field is the IP source address of the IP datagram containing the ICMP error, the name field is just the numerical address resolved to a name (a dns PTR request) or UNKNOWN if the resolution failed.
 
-* The ICMP Time exceeded during transit or reassembly format is a bit different:
+The ICMP Time exceeded during transit or reassembly format is a bit different:
 
 * TTL 0 during transit from ip=192.168.1.1 name=nano.marmoc.net
 
