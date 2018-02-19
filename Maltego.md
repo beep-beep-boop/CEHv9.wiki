@@ -1,0 +1,1 @@
+_From my experience, I don't think this program is worth the cost in 2013. When I used it, I remember that it was difficult to deduce what the sources of some of the links between nodes were. And that was enough to turn me off. Still, www.threadcrowd.com seems to use it well. I like their passive DNS collection, but did not note where they obtained this data._
