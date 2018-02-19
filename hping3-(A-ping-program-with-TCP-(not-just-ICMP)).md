@@ -9,6 +9,6 @@
 
 > hping is a command-line oriented TCP/IP packet assembler/analyzer. The interface is inspired to the ping(8) unix command, but hping isn't only able to send ICMP echo requests. It supports TCP, UDP, ICMP and RAW-IP protocols, has a traceroute mode, the ability to send files between a covered channel, and many other features. > 
 
-_ was this project abandoned by the original founder and then forked and updated by others? or am I thinking of a similar ping type application? Maybe hping vs hping3?_
+_was this project abandoned by the original founder and then forked and updated by others? or am I thinking of a similar ping type application? Maybe hping vs hping3?_
 
 Salvatore Sanfilippo <antirez (at) invece.org
