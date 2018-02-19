@@ -1,1 +1,1 @@
-> an oldie, but a goodie. sometimes you just need to keep it simple, stupid.> 
+> an oldie, but a goodie. sometimes you just need to keep it simple, stupid. > 
