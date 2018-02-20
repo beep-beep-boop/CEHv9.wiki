@@ -5,3 +5,6 @@ _an oldie, but a goodie. sometimes you just need to keep it simple, stupid._
 official website: https://nmap.org
 
 **NMAP man from terminal output**
+
+**some flashcards online that are OK**
+https://quizlet.com/57763247/ceh-nmap-switches-flash-cards/
