@@ -4,7 +4,8 @@ _an oldie, but a goodie. sometimes you just need to keep it simple, stupid._
 
 official website: https://nmap.org
 
-NMAP man from terminal output:
+**NMAP man from terminal output**
+[ ] fix the weird output issue. maybe output man nmap to a pdf
 
 NMAP(1)                      Nmap Reference Guide                      NMAP(1)
 
